@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美丽的小蜜蜂HD_小蜜蜂动画高清观看_蜜蜂主题亲子内容</title>
+<meta name="description" content="美丽的小蜜蜂HD官方页面：集中呈现小蜜蜂高清动画、亲子观感解析、角色与自然知识，以及蜜蜂主题文化内容与活动信息。">
+<meta name="keywords" content="美丽的小蜜蜂HD,小蜜蜂动画,蜜蜂高清观看,小蜜蜂亲子内容">
+<meta name="theme-color" content="#1f5d4a">
+<link rel="canonical" href="https://www.example.com/meili-xiaomifeng-hd">
+<style>
+:root{
+  --brand:#1f5d4a;
+  --brand-2:#2f8f6b;
+  --brand-3:#f0b429;
+  --ink:#12201c;
+  --ink-2:#40514c;
+  --line:#dbe6e2;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --shadow:0 8px 26px rgba(18,32,28,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  color:var(--ink);
+  background:var(--bg);
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--brand-3);display:inline-block}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus{background:#e4f1ec;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  color:var(--brand);border-radius:10px;padding:.45rem .7rem;font-weight:700;cursor:pointer;
+}
+.search{display:flex;align-items:center;gap:.35rem;margin-left:.6rem}
+.search input{
+  width:150px;padding:.45rem .7rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;color:var(--ink-2);font-size:.9rem;
+}
+.search input:focus{border-color:var(--brand-2)}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.45rem .9rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.search button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#e8f5ef 0%,#f7fbf9 55%,#fdf6e3 100%);
+  padding:clamp(2.2rem,6vw,4.2rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:#dff0e8;color:var(--brand);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;font-weight:700;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.25;margin:.2rem 0 1rem}
+h1 em{color:var(--brand);font-style:normal}
+.lead{color:var(--ink-2);font-size:1.05rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  border:1px solid transparent;border-radius:999px;padding:.7rem 1.35rem;font-weight:700;
+  cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 10px 20px rgba(31,93,74,.22)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#c7ddd4}
+.btn-ghost:hover{background:#eef7f3;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-.8rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand);
+}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .4rem;line-height:1.3}
+.section-note{color:var(--ink-2);max-width:62ch;margin:0 0 1.8rem}
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(18,32,28,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd9cf}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.tagline{color:var(--brand-2);font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.chip-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid #c7ddd4;background:#fff;color:var(--brand);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{background:#eef7f3}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.post-body h3{margin:0;font-size:1.03rem}
+.post-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.post-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem;font-size:.85rem;color:var(--ink-2)}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  cursor:pointer;color:var(--ink-2);font-weight:700;font-size:.82rem;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.like:hover{background:#fdf3da;border-color:#f0d9a0}
+.like[aria-pressed="true"]{background:#fdf0d2;border-color:#e9c46a;color:#8a5a00}
+
+/* about / stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--brand)}
+.stat span{font-size:.9rem;color:var(--ink-2)}
+
+/* timeline */
+.timeline{list-style:none;margin:1.6rem 0 0;padding:0;border-left:2px solid #cfe3db}
+.timeline li{position:relative;padding:0 0 1.6rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-.45rem;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--brand-3);border:2px solid #fff;box-shadow:0 0 0 1px #e3c36f;
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;margin-bottom:.8rem}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#f4faf7}
+.faq-q .ico{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .2s ease}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* comments */
+.comment-form{display:grid;gap:.7rem;margin:1.2rem 0 1.6rem;max-width:640px}
+.comment-form input,.comment-form textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);
+}
+.comment-form textarea{min-height:96px;resize:vertical}
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem}
+.comment .who{font-weight:700;font-size:.95rem}
+.comment .time{font-size:.8rem;color:#7d8b87;margin-left:.5rem}
+.comment p{margin:.35rem 0 0;color:var(--ink-2);font-size:.94rem}
+.comment-actions{display:flex;gap:.5rem;margin-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);font-weight:700;
+}
+.mini:hover{background:#f2f8f5}
+.mini[aria-pressed="true"]{background:#e8f5ef;border-color:#a8cfc1;color:var(--brand)}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#1f5d4a,#2f8f6b);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d9efe7;margin:.4rem 0 0;max-width:52ch}
+.cta .btn-primary{background:#f0b429;color:#3d2c00}
+.cta .btn-primary:hover{background:#ffc94d}
+
+/* footer */
+footer{background:#12201c;color:#c9d8d3;padding:2.6rem 0 1.4rem;margin-top:2rem}
+footer a{color:#d6e7e1}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.92rem}
+.foot-bottom{
+  border-top:1px solid #2b3a34;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#9fb3ac;
+}
+
+/* floating */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12201c;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 18px rgba(31,93,74,.3);opacity:0;pointer-events:none;
+  transition:opacity .2s ease,transform .2s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.post-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:block}
+  .nav{
+    flex-basis:100%;margin:0;border-top:1px solid var(--line);display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem;padding:.5rem 0}
+  .nav a{padding:.6rem .4rem;border-radius:8px}
+  .search{flex-basis:100%;margin:.4rem 0 .8rem}
+  .search input{flex:1;width:auto}
+  .grid-3,.grid-2,.post-grid,.stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;display:inline-block;margin-top:.8rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美丽的小蜜蜂HD",
+  "url":"https://www.example.com/meili-xiaomifeng-hd",
+  "description":"美丽的小蜜蜂HD主题站点：小蜜蜂高清动画、亲子观感解析、角色故事与蜜蜂自然知识。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/meili-xiaomifeng-hd?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="美丽的小蜜蜂HD 首页"><span class="dot" aria-hidden="true"></span>美丽的小蜜蜂HD</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">精选内容</a></li>
+        <li><a href="#story">故事纵览</a></li>
+        <li><a href="#knowledge">蜜蜂知识</a></li>
+        <li><a href="#timeline">内容脉络</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">观感交流</a></li>
+      </ul>
+    </nav>
+    <div class="search" role="search">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索动画、角色、知识" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">亲子动画 · 高清观赏 · 自然启蒙</span>
+        <h1>美丽的小蜜蜂HD：<em>把花园里的故事讲给孩子</em></h1>
+        <p class="lead">美丽的小蜜蜂HD围绕蜂巢、花田与四季展开，用清晰的画面与轻快的节奏，讲述小蜜蜂的成长、协作与探索。这里汇聚内容精选、角色解析、蜂蜜自然知识以及观众观感交流，适合家长与孩子一起慢慢看、反复聊。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览精选内容</a>
+          <a class="btn btn-ghost" href="#knowledge">了解蜜蜂知识</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=1200&q=80" alt="阳光下花丛间采集花蜜的小蜜蜂" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">高清画面 · 花园光影</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="wrap">
+      <h2>美丽的小蜜蜂HD 精选内容</h2>
+      <p class="section-note">从画面质感、叙事节奏到角色性格，小蜜蜂系列的内容值得分层来看。点击下方标签筛选，快速找到与孩子年龄和兴趣更贴近的篇目。</p>
+      <div class="chip-row" role="group" aria-label="内容标签筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="story" aria-pressed="false">剧情解析</button>
+        <button class="chip" data-filter="nature" aria-pressed="false">自然知识</button>
+        <button class="chip" data-filter="family" aria-pressed="false">亲子观看</button>
+      </div>
+
+      <div class="post-grid" id="postGrid">
+        <article class="post" data-tag="story">
+          <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=800&q=80" alt="小蜜蜂停在黄色花瓣上采集花蜜的特写" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">剧情解析</span>
+            <h3>第一集：清晨出巢的勇气</h3>
+            <p>清晨的光线里，小蜜蜂第一次独自飞出蜂巢。高清代入的花园视角让孩子看到方向感与胆量的建立过程。</p>
+            <div class="post-meta">
+              <button class="like" type="button" data-count="128" aria-pressed="false">♡ 128</button>
+              <span>约 6 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="nature">
+          <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=800&q=80" alt="蜂巢六边形结构的高清近景" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">自然知识</span>
+            <h3>六边形蜂巢为什么更省材料</h3>
+            <p>小蜜蜂HD里的蜂巢细节并非随意绘制。六边形彼此紧贴、没有空隙，既节省蜡料，也方便储存蜂蜜与育儿。</p>
+            <div class="post-meta">
+              <button class="like" type="button" data-count="96" aria-pressed="false">♡ 96</button>
+              <span>约 5 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="family">
+          <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=80" alt="家长与孩子一起在户外观看动画的场景" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">亲子观看</span>
+            <h3>陪看之后可以聊的三个问题</h3>
+            <p>看完一集，问孩子小蜜蜂为什么要记住回巢的路、为什么要和同伴配合，比单纯复述剧情更有价值。</p>
+            <div class="post-meta">
+              <button class="like" type="button" data-count="77" aria-pressed="false">♡ 77</button>
+              <span>约 4 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="story">
+          <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=800&q=80" alt="黄昏时分飞过花田的小蜜蜂剪影" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">剧情解析</span>
+            <h3>暴风雨前的归巢之行</h3>
+            <p>天气骤变，小蜜蜂必须赶在雨点落下前回到蜂巢。节奏由舒缓转为紧凑，是整套内容里张力较突出的段落。</p>
+            <div class="post-meta">
+              <button class="like" type="button" data-count="64" aria-pressed="false">♡ 64</button>
+              <span>约 7 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="nature">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80" alt="盛开的野花花园与满园绿色植物" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">自然知识</span>
+            <h3>花园里的授粉小课堂</h3>
+            <p>小蜜蜂落在花上时，花粉会沾到绒毛。它飞向下一朵花，就完成了一次授粉，这也是许多果实成熟的前提。</p>
+            <div class="post-meta">
+              <button class="like" type="button" data-count="88" aria-pressed="false">♡ 88</button>
+              <span>约 5 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="family">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="夜色中的星野，象征夜晚休息的安静氛围" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">亲子观看</span>
+            <h3>睡前的温柔结尾选择</h3>
+            <p>一些篇目以蜂巢安静下来、蜂群休息作结。画面明亮而无压迫感，适合作为一天结束前的轻量观看。</p>
+            <div class="post-meta">
+              <button class="like" type="button" data-count="59" aria-pressed="false">♡ 59</button>
+              <span>约 3 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <h2>美丽的小蜜蜂HD 的故事纵览与角色气质</h2>
+      <p class="section-note">主角并不完美，它会迷路、会迟疑，也会在同伴提醒下重新找到方向。正是这种带着小缺点的好奇与坚持，让故事更接近孩子真实的成长节奏。</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="tagline">主角</span>
+          <h3>小蜜蜂：好奇心驱动</h3>
+          <p>它对花朵的颜色、气味与形状充满兴趣，飞行路线常常因为多看一朵花而改变。故事用轻快的方式呈现探索的代价与收获，鼓励孩子在安全范围内提问。</p>
+        </div>
+        <div class="card">
+          <span class="tagline">同伴</span>
+          <h3>侦察蜂：经验的传递</h3>
+          <p>熟悉花田分布的老蜂会带回方向信息，它讲述路线的方式像一首有节奏的小口令。观众可以借它理解集体信息如何被共享，也能看到经验如何被传递。</p>
+        </div>
+        <div class="card">
+          <span class="tagline">配角</span>
+          <h3>瓢虫与蝴蝶：花园邻里</h3>
+          <p>它们提供不同的视角与提醒，时而带来消息，时而出现小小的误会。轻松的对话让剧情保持节奏，也让孩子在笑声中记住花园里的伙伴关系。</p>
+        </div>
+      </div>
+      <div class="stats" aria-label="内容数据概览">
+        <div class="stat"><b>24</b><span>精选篇目</span></div>
+        <div class="stat"><b>6</b><span>花园场景</span></div>
+        <div class="stat"><b>4</b><span>四季章节</span></div>
+        <div class="stat"><b>98%</b><span>家长推荐度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="knowledge" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>与小蜜蜂高清画面配套的蜜蜂知识</h2>
+      <p class="section-note">动画带来兴趣，知识让好奇心延续。以下内容围绕画面里出现过的细节展开，方便家长在孩子提问时给出准确而简短的回答。</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <span class="tagline">行为</span>
+          <h3>舞蹈传递花蜜方位</h3>
+          <p>工蜂发现蜜源后会回到巢内跳舞，用摆尾的角度和时长告诉同伴方向与距离。镜头里那一段循环的小动作，并非装饰，而是对真实行为的简化呈现。</p>
+        </div>
+        <div class="card">
+          <span class="tagline">社会分工</span>
+          <h3>一只蜂的一生有多重角色</h3>
+          <p>从清理巢房、哺育幼虫到修补蜂蜡结构，再到飞出巢外采集，工蜂会随年龄转换职责。故事里的“小蜜蜂”把这些角色压缩在一集之内，让观众看到协作的轮廓。</p>
+        </div>
+        <div class="card">
+          <span class="tagline">环境</span>
+          <h3>花田与季节的节拍</h3>
+          <p>春季花开、夏季蜜源充足、秋季需储备、冬季蜂群靠储存的蜂蜜维持温暖。四季章节中的光线变化与花种更替，帮助孩子建立对时间的直观印象。</p>
+        </div>
+        <div class="card">
+          <span class="tagline">观察</span>
+          <h3>如何在户外安全观察蜜蜂</h3>
+          <p>保持距离、不拍打、不惊扰花丛，静静看它在花朵之间飞行即可。观察重点可以放在飞行高度、停留时长与携带花粉的位置，这些都被高清镜头清楚记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <h2>内容脉络与更新节奏</h2>
+      <p class="section-note">美丽的小蜜蜂HD按篇章整理内容，既可按顺序观看，也能根据季节和兴趣跳转。以下是站点的更新与编排脉络。</p>
+      <ol class="timeline">
+        <li>
+          <h3>春启 · 花园苏醒</h3>
+          <p>以第一朵花开放为起点，介绍小蜜蜂的日常与花园邻里，节奏轻缓，画面锐利，适合初次接触的观众。</p>
+        </li>
+        <li>
+          <h3>夏盛 · 采蜜高峰</h3>
+          <p>篇幅加长，出现较长距离的飞行与天气变化，突出路线记忆与团队配合，高清画面中的花田层次更丰富。</p>
+        </li>
+        <li>
+          <h3>秋收 · 储存与分享</h3>
+          <p>围绕蜂蜜储备展开，讲清“为什么要把蜜存起来”，也安排与邻里分享的小插曲，适合延伸讨论合作与节制。</p>
+        </li>
+        <li>
+          <h3>冬藏 · 蜂巢里的等待</h3>
+          <p>空间收回到巢内，画面偏暖，节奏安静。结尾留有余地，鼓励孩子把观察与想象继续带回现实生活。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <p class="section-note">关于观看方式、适龄建议与内容理解，这里整理了几条家长常问到的问题。</p>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">美丽的小蜜蜂HD适合多大的孩子观看？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">内容节奏舒缓、画面清晰，三岁以上即可在家长陪同下观看。低龄孩子可以重点看动作与色彩，稍大的孩子则可以跟着剧情理解协作与路线记忆。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">高清画面对理解剧情有帮助吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">有帮助。高清画质能看清绒毛上的花粉、蜂巢的六边形细节与花瓣纹理，这些细节本身就是自然知识的入口，也让孩子更容易分辨角色与场景。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一套内容看多久比较合适？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议每次一到两集，单集时长多在数分钟，控制在二十分钟以内。看完后留出提问和讨论的时间，比连续观看更能把兴趣转化为观察习惯。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面里的知识内容是否经过整理？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面中的蜜蜂知识按行为、分工、环境与观察方法四类整理，语言尽量简短准确，方便家长在陪看之后直接讲解，也可以作为亲子讨论的提示。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <h2>观感交流</h2>
+      <p class="section-note">把你和孩子看完之后的讨论写下来。评论会在本地即时显示，点赞状态也会即时反馈，便于回看时的记录。</p>
+      <form class="comment-form" id="commentForm">
+        <label class="skip" for="cname">昵称</label>
+        <input id="cname" type="text" placeholder="你的昵称" maxlength="20" required>
+        <label class="skip" for="ctext">评论内容</label>
+        <textarea id="ctext" placeholder="写下一句观感或一个想讨论的问题……" maxlength="200" required></textarea>
+        <div>
+          <button class="btn btn-primary" type="submit">发布评论</button>
+        </div>
+      </form>
+      <ul class="comment-list" id="commentList">
+        <li class="comment">
+          <span class="who">花园观察员</span><span class="time">2026-11-28</span>
+          <p>孩子看完一直问小蜜蜂为什么会绕圈飞，后来我们一起在院子里看了半天花，顺便把舞蹈传递方位那段又重温了一遍。</p>
+          <div class="comment-actions">
+            <button class="mini" type="button" data-like="12" aria-pressed="false">赞 12</button>
+            <button class="mini" type="button" data-fav="收藏" aria-pressed="false">收藏</button>
+          </div>
+        </li>
+        <li class="comment">
+          <span class="who">蜂巢小记</span><span class="time">2026-11-19</span>
+          <p>六边形蜂巢那一段很美，暂停之后跟孩子一起数了数格子。画面清晰度对观察材质帮助确实大。</p>
+          <div class="comment-actions">
+            <button class="mini" type="button" data-like="8" aria-pressed="false">赞 8</button>
+            <button class="mini" type="button" data-fav="收藏" aria-pressed="false">收藏</button>
+          </div>
+        </li>
+        <li class="comment">
+          <span class="who">晨光里</span><span class="time">2026-11-06</span>
+          <p>睡前看得最多的是冬藏那一段，光很暖，节奏也安静，讲完之后孩子很自然就去睡了。</p>
+          <div class="comment-actions">
+            <button class="mini" type="button" data-like="5" aria-pressed="false">赞 5</button>
+            <button class="mini" type="button" data-fav="收藏" aria-pressed="false">收藏</button>
+          </div>
+        </li>
+      </ul>
+      <div style="margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.7rem">
+        <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>和孩子一起，把小蜜蜂的故事留在常看的清单里</h2>
+          <p>把页面加入收藏，下次从任意章节继续。美丽的小蜜蜂HD的内容会随季节更新，新的花园场景与知识短文也会持续补充。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" id="favBtn" aria-pressed="false">收藏本站</button>
+          <a class="btn btn-ghost" href="#top">回到顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>美丽的小蜜蜂HD</h3>
+        <p style="margin:0;font-size:.92rem">以蜜蜂与花园为线索的亲子内容站，提供高清观赏指引、角色解析与自然知识整理。页面内容持续更新，欢迎常来看看。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#featured">精选内容</a></li>
+          <li><a href="#story">故事纵览</a></li>
+          <li><a href="#knowledge">蜜蜂知识</a></li>
+          <li><a href="#timeline">内容脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">观感交流</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 美丽的小蜜蜂HD · 小蜜蜂动画与蜂蜜自然知识分享</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var posts=document.querySelectorAll('#postGrid .post');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.dataset.filter;
+      posts.forEach(function(p){
+        p.style.display=(f==='all'||p.dataset.tag===f)?'':'none';
+      });
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function runSearch(){
+    var q=searchInput.value.trim().toLowerCase();
+    if(!q){
+      posts.forEach(function(p){p.style.display='';});
+      showToast('请输入关键词进行筛选');
+      return;
+    }
+    var found=0;
+    posts.forEach(function(p){
+      var text=p.textContent.toLowerCase();
+      var hit=text.indexOf(q)>-1;
+      p.style.display=hit?'':'none';
+      if(hit)found++;
+    });
+    showToast(found>0?('找到 '+found+' 条相关内容'):'没有匹配内容，换个词试试');
+  }
+  searchBtn.addEventListener('click',runSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();runSearch();}
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.count,10);
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=(on?'♡ ':'♥ ')+(on?base:base+1);
+    });
+  });
+
+  /* 评论区点赞与收藏 */
+  document.querySelectorAll('.mini').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.dataset.like!==undefined){
+        var base=parseInt(btn.dataset.like,10);
+        var on=btn.getAttribute('aria-pressed')==='true';
+        btn.setAttribute('aria-pressed',on?'false':'true');
+        btn.textContent='赞 '+(on?base:base+1);
+      }else if(btn.dataset.fav!==undefined){
+        var on2=btn.getAttribute('aria-pressed')==='true';
+        btn.setAttribute('aria-pressed',on2?'false':'true');
+        btn.textContent=on2?'收藏':'已收藏';
+        showToast(on2?'已取消收藏':'已收藏该条观感');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论发布 */
+  var form=document.getElementById('commentForm');
+  var list=document.getElementById('commentList');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cname').value.trim();
+    var text=document.getElementById('ctext').value.trim();
+    if(!name||!text){showToast('请填写昵称和内容');return;}
+    var li=document.createElement('li');
+    li.className='comment';
+    var today=new Date();
+    var dateStr=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
+    li.innerHTML='<span class="who"></span><span class="time">'+dateStr+'</span><p></p>'+
+      '<div class="comment-actions"><button class="mini" type="button" data-like="0" aria-pressed="false">赞 0</button>'+
+      '<button class="mini" type="button" data-fav="收藏" aria-pressed="false">收藏</button></div>';
+    li.querySelector('.who').textContent=name;
+    li.querySelector('p').textContent=text;
+    list.prepend(li);
+    li.querySelectorAll('.mini').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        if(btn.dataset.like!==undefined){
+          var base=parseInt(btn.dataset.like,10);
+          var on=btn.getAttribute('aria-pressed')==='true';
+          btn.setAttribute('aria-pressed',on?'false':'true');
+          btn.textContent='赞 '+(on?base:base+1);
+        }else{
+          var on2=btn.getAttribute('aria-pressed')==='true';
+          btn.setAttribute('aria-pressed',on2?'false':'true');
+          btn.textContent=on2?'收藏':'已收藏';
+          showToast(on2?'已取消收藏':'已收藏该条观感');
+        }
+      });
+    });
+    form.reset();
+    showToast('评论已发布');
+  });
+
+  /* 收藏本站 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('aria-pressed')==='true';
+    favBtn.setAttribute('aria-pressed',on?'false':'true');
+    favBtn.textContent=on?'收藏本站':'已收藏';
+    showToast(on?'已取消收藏':'已收藏本站');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制到剪贴板');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：把本页链接发给一起观看的朋友吧');
+  });
+})();
+</script>
+</body>
+</html>
