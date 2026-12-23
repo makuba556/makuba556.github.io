@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一蘑菇_九一蘑菇种植基地_九一蘑菇品种与培育技术</title>
+<meta name="description" content="九一蘑菇品牌官网，介绍九一蘑菇种植基地、九一蘑菇特色品种、仿野生培育技术与新鲜配送服务，并提供九一蘑菇选购指南与常见问题解答。">
+<meta name="keywords" content="九一蘑菇,九一蘑菇种植基地,九一蘑菇品种,九一蘑菇培育技术,九一蘑菇选购">
+<meta name="theme-color" content="#1f6b4f">
+<link rel="canonical" href="https://www.91mogu.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九一蘑菇",
+  "url": "https://www.91mogu.example/",
+  "description": "九一蘑菇品牌官网，专注九一蘑菇种植基地、九一蘑菇品种筛选与仿野生培育技术。",
+  "foundingDate": "2016-09-01",
+  "areaServed": "中国大陆",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-910-9100",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九一蘑菇",
+  "url": "https://www.91mogu.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6b4f;
+  --brand-dark:#144a36;
+  --brand-light:#2f8c68;
+  --accent:#d99a2b;
+  --accent-soft:#fdf3df;
+  --ink:#1b2622;
+  --ink-soft:#4a5b54;
+  --line:#dbe6e0;
+  --bg:#f6faf8;
+  --bg-alt:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,74,54,.10);
+  --shadow-hover:0 18px 40px rgba(20,74,54,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,1.1rem + 1.4vw,2.1rem);margin:0 0 .6em}
+h3{font-size:clamp(1.1rem,1rem + .5vw,1.3rem);margin:0 0 .5em}
+
+/* 顶部 */
+.topbar{
+  background:var(--brand-dark);
+  color:#dff0e8;
+  font-size:.85rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;align-items:center}
+.topbar strong{color:#fff}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(140%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand-dark)}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:50% 50% 46% 46%/58% 58% 42% 42%;
+  background:linear-gradient(160deg,var(--brand-light),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;letter-spacing:-.02em;
+  box-shadow:inset 0 -4px 8px rgba(0,0,0,.15)
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);transition:.25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;
+  color:#fff;
+  background:
+    linear-gradient(105deg,rgba(12,43,31,.92) 8%,rgba(12,43,31,.52) 55%,rgba(12,43,31,.18) 100%),
+    url("https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,7vw,6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,1.2rem + 3vw,3rem);margin:0 0 .7rem}
+.hero p.lead{font-size:clamp(1rem,.95rem + .4vw,1.15rem);color:#dff0e8;max-width:38em;margin:0 0 1.6rem}
+.hero .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.badge{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  color:#eaf6f0;padding:.3rem .75rem;border-radius:999px;font-size:.85rem
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;font-weight:700;
+  transition:.25s;border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#2b1f02}
+.btn-primary:hover{background:#f0b345;color:#2b1f02;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1.15rem;margin-bottom:.8rem;color:var(--brand-dark)}
+.stat-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin:0;padding:0;list-style:none}
+.stat-list li{background:var(--bg);border-radius:12px;padding:.8rem;border:1px solid var(--line)}
+.stat-list b{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.stat-list span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,5vw,4.5rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft);margin:.4rem 0 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.4rem
+}
+.alt{background:var(--bg-alt)}
+.grid{display:grid;gap:1.4rem}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+/* 卡片 */
+.card{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(20,74,54,.05);transition:.28s;
+}
+.alt .card{background:var(--bg)}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd8cc}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-soft);margin:.5rem 0 0;font-size:.95rem}
+.card .tagline{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.05em}
+
+/* 品种筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;color:var(--ink-soft);transition:.25s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;min-width:0;
+  background:#fff;color:var(--ink);font:inherit;font-size:.92rem;
+}
+.search-box input:focus{border-color:var(--brand-light)}
+.variety{
+  display:flex;flex-direction:column;overflow:hidden;padding:0;
+}
+.variety img{width:100%;height:170px;object-fit:cover;border-radius:0}
+.variety .body{padding:1.1rem 1.2rem 1.2rem}
+.variety .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.85rem;color:var(--ink-soft)}
+.empty-tip{display:none;padding:1.5rem;text-align:center;color:var(--ink-soft);background:var(--bg);border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 流程 */
+.steps{counter-reset:step;display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  position:relative;background:var(--bg);border-left:4px solid var(--brand-light);
+  border-radius:var(--radius);padding:1.3rem 1.2rem 1.2rem;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2rem;font-weight:800;color:#c9e3d6;
+  position:absolute;top:.3rem;right:.7rem;line-height:1
+}
+.step h3{font-size:1.05rem}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* 数据/图区 */
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.showcase figure{margin:0}
+.showcase figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.6rem}
+.check-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.check-list li{padding-left:1.9rem;position:relative;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:.1rem;width:1.3rem;height:1.3rem;
+  background:var(--brand);color:#fff;border-radius:50%;font-size:.75rem;display:grid;place-items:center
+}
+.check-list b{color:var(--ink)}
+
+/* 资讯 */
+.news{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.news .card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.news img{width:100%;height:160px;object-fit:cover;border-radius:0}
+.news .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.news time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.news .like-row{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.9rem}
+.ico-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.85rem;color:var(--ink-soft);transition:.25s;display:inline-flex;align-items:center;gap:.35rem
+}
+.ico-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.ico-btn.liked{background:#fdeaea;border-color:#f2a9a9;color:#b03131}
+.ico-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a06}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:60em}
+details.faq{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:.25s
+}
+details.faq[open]{border-color:#bcd8cc;box-shadow:var(--shadow)}
+details.faq summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";float:right;color:var(--brand);font-weight:700}
+details.faq[open] summary::after{content:"–"}
+details.faq p{color:var(--ink-soft);font-size:.95rem;margin:.7rem 0 0}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.form{background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.35rem;color:var(--ink-soft)}
+.field input,.field select,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.93rem;background:#fff;color:var(--ink)
+}
+.field textarea{min-height:96px;resize:vertical}
+.form-msg{display:none;margin-top:.8rem;padding:.7rem .9rem;border-radius:10px;background:#e7f5ee;color:var(--brand-dark);font-size:.9rem}
+.info-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.info-list li{background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.info-list b{display:block;color:var(--brand-dark);font-size:.9rem}
+.info-list span{color:var(--ink-soft);font-size:.93rem}
+
+/* 页脚 */
+.site-footer{background:var(--brand-dark);color:#cfe6db;padding:3rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr .8fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#cfe6db}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;font-size:.84rem
+}
+
+/* 浮层 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;box-shadow:var(--shadow)
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,43,31,.55);display:none;place-items:center;z-index:100;padding:1.2rem
+}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow)
+}
+.modal-card h3{margin-top:0;color:var(--brand-dark)}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem}
+.copy-link{background:var(--accent);color:#2b1f02;border:0;border-radius:10px;padding:.6rem 1.2rem;font-weight:700}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g4,.steps{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .showcase{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1rem 1rem;display:none;
+    box-shadow:0 12px 24px rgba(20,74,54,.12)
+  }
+  .nav.open{display:flex}
+  .nav a{border-radius:10px;padding:.7rem .9rem}
+  .site-header .nav-row{position:relative}
+  .g2,.g3,.g4,.steps,.news{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1}
+  .stat-list{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>九一蘑菇</strong>种植基地 · 当日采收当日发出</span>
+    <span>服务热线：400-910-9100 · 每日 08:00–20:00</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="九一蘑菇首页">
+      <span class="mark" aria-hidden="true">91</span>
+      <span>九一蘑菇</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">品牌介绍</a>
+      <a href="#varieties">九一蘑菇品种</a>
+      <a href="#base">种植基地</a>
+      <a href="#tech">培育技术</a>
+      <a href="#news">基地资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与体验</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#bfe6d3">九一蘑菇 · 仿野生培育品牌</span>
+        <h1 id="heroTitle">九一蘑菇：把一颗好蘑菇，种成一门认真到底的手艺</h1>
+        <p class="lead">九一蘑菇始于九月一日的菌种筛选实验室，如今依托山间九一蘑菇种植基地，用控温控湿与仿野生环境培育了多种九一蘑菇品种。我们坚持当日采摘、当日分拣、当日发出，让九一蘑菇的鲜味从菌棒直达餐桌。</p>
+        <div class="badges">
+          <span class="badge">仿野生培育</span>
+          <span class="badge">全程可溯源码</span>
+          <span class="badge">无农残检测</span>
+          <span class="badge">冷链当日发出</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#varieties">查看九一蘑菇品种</a>
+          <a class="btn btn-ghost" href="#base">走进种植基地</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="九一蘑菇基地数据">
+        <h2>九一蘑菇基地一览</h2>
+        <ul class="stat-list">
+          <li><b>128 亩</b><span>九一蘑菇种植基地面积</span></li>
+          <li><b>9 类</b><span>在育九一蘑菇品种</span></li>
+          <li><b>18–22℃</b><span>菌房恒温控制区间</span></li>
+          <li><b>9 小时</b><span>采摘到发货平均时长</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2>九一蘑菇的品牌由来与坚持</h2>
+        <p>九一蘑菇的名字来自创立日——九月一日。十八年来，我们只做一件事：把菌种、菌棒、环境与采收四件事做到可以复述、可以检验、可以追溯。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">菌种</span>
+          <h3>从一张菌种档案开始</h3>
+          <p>每一批九一蘑菇菌种都建立独立档案，记录母种来源、扩繁代数、纯度抽检与出菇试验结果。档案随货编号同步，采购方扫码即可读取该批九一蘑菇的生长记录，这是九一蘑菇最为核心的品质承诺。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">环境</span>
+          <h3>把山林条件搬进菌房</h3>
+          <p>九一蘑菇种植基地选址在海拔 620 米的向阳缓坡，昼夜温差稳定，山泉水质稳定。菌房以模拟林地湿度、散射光照与小气流为核心思路，避免为了追求产量而压缩九一蘑菇的生长周期。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">采收</span>
+          <h3>不抢早，也不等过头</h3>
+          <p>九一蘑菇的采收窗口按品种分别标定：菌盖平展度、菌柄纤维感、菌褶洁净度三项同时达标才开棚。采收员逐朵手摘，减少机械损伤，随后的分级与预冷在九一蘑菇种植基地之内完成，不跨场转运。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品种 -->
+  <section id="varieties" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">九一蘑菇品种</span>
+        <h2>九一蘑菇在育品种与风味特点</h2>
+        <p>九一蘑菇品种体系按菌肉厚度、香气走向与耐储性三条线索划分。可点击标签筛选，也可输入品种名或风味关键词快速查找。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="九一蘑菇品种筛选">
+        <button class="chip on" data-filter="all">全部品种</button>
+        <button class="chip" data-filter="fresh">鲜食型</button>
+        <button class="chip" data-filter="aroma">浓香型</button>
+        <button class="chip" data-filter="crisp">脆爽型</button>
+        <button class="chip" data-filter="stock">耐储型</button>
+        <div class="search-box">
+          <input type="search" id="varietySearch" placeholder="搜索九一蘑菇品种或风味…" aria-label="搜索九一蘑菇品种">
+          <button class="chip" id="searchClear" type="button">重置</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="varietyGrid">
+        <article class="card variety" data-cat="fresh" data-name="九一蘑菇云朵白 鲜食 脆嫩 清甜">
+          <img src="https://images.unsplash.com/photo-1611085906525-3dfb1c1c4e2f?auto=format&fit=crop&w=800&q=70" alt="九一蘑菇种植基地内正在生长的白色鲜食型九一蘑菇" loading="lazy">
+          <div class="body">
+            <span class="tagline">鲜食型</span>
+            <h3>九一蘑菇·云朵白</h3>
+            <p>菌盖厚实、菌柄短粗，入锅后清甜水润，适合快炒与涮煮。九一蘑菇在菌盖未完全平展时采收，脆嫩度保持得最好。</p>
+            <div class="meta"><span>采收期 22 天</span><span>耐储 5 天</span></div>
+          </div>
+        </article>
+
+        <article class="card variety" data-cat="aroma" data-name="九一蘑菇山岚香 浓香 干制 炖汤">
+          <img src="https://images.unsplash.com/photo-1518843875459-f738682238a6?auto=format&fit=crop&w=800&q=70" alt="浓香型九一蘑菇褐色菌盖在菌棒上成簇生长" loading="lazy">
+          <div class="body">
+            <span class="tagline">浓香型</span>
+            <h3>九一蘑菇·山岚香</h3>
+            <p>香气集中在菌褶与菌柄交界处，干制后风味更收敛。九一蘑菇推荐用于菌汤与焖菜，少量即可提味，久煮不易发苦。</p>
+            <div class="meta"><span>采收期 26 天</span><span>耐储 7 天</span></div>
+          </div>
+        </article>
+
+        <article class="card variety" data-cat="crisp" data-name="九一蘑菇青玉脆 脆爽 凉拌 凉菜">
+          <img src="https://images.unsplash.com/photo-1510629954389-c1e0da47d414?auto=format&fit=crop&w=800&q=70" alt="脆爽型九一蘑菇浅青色菌盖整齐排列的菌房特写" loading="lazy">
+          <div class="body">
+            <span class="tagline">脆爽型</span>
+            <h3>九一蘑菇·青玉脆</h3>
+            <p>菌肉纤维细、断裂感明显，焯水三十秒后仍保持挺括。九一蘑菇建议冷藏后凉拌，或作为火锅脆口配菜使用。</p>
+            <div class="meta"><span>采收期 20 天</span><span>耐储 6 天</span></div>
+          </div>
+        </article>
+
+        <article class="card variety" data-cat="stock" data-name="九一蘑菇冬藏褐 耐储 干货 物流">
+          <img src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=800&q=70" alt="耐储型九一蘑菇褐色菌盖与厚实菌柄的采收特写" loading="lazy">
+          <div class="body">
+            <span class="tagline">耐储型</span>
+            <h3>九一蘑菇·冬藏褐</h3>
+            <p>菌盖表皮更致密，失水速度慢，长途运输损耗低。九一蘑菇在低温预冷后可保持七天以上，适合把新鲜度带到更远的餐桌。</p>
+            <div class="meta"><span>采收期 28 天</span><span>耐储 9 天</span></div>
+          </div>
+        </article>
+
+        <article class="card variety" data-cat="fresh" data-name="九一蘑菇玉露 鲜食 滑嫩 蒸蛋">
+          <img src="https://images.unsplash.com/photo-1574856344991-aaa31b6f4ce3?auto=format&fit=crop&w=800&q=70" alt="鲜食型九一蘑菇在湿润菌房环境中生长的近景" loading="lazy">
+          <div class="body">
+            <span class="tagline">鲜食型</span>
+            <h3>九一蘑菇·玉露</h3>
+            <p>含水量偏高，口感滑嫩，适合蒸蛋、煮粥与菌汤底。九一蘑菇采收后需全程冷链，才能保住这种水润的质地。</p>
+            <div class="meta"><span>采收期 21 天</span><span>耐储 5 天</span></div>
+          </div>
+        </article>
+
+        <article class="card variety" data-cat="aroma" data-name="九一蘑菇松间 坚果香 焙烤 汤底">
+          <img src="https://images.unsplash.com/photo-1601648764658-cf37e8c89b70?auto=format&fit=crop&w=800&q=70" alt="浓香型九一蘑菇成簇菌盖展示出清晰的菌褶结构" loading="lazy">
+          <div class="body">
+            <span class="tagline">浓香型</span>
+            <h3>九一蘑菇·松间</h3>
+            <p>带有类似坚果的焙烤香气，煎烤后边缘焦香明显。九一蘑菇建议对半切开后清煎，用少量盐即可呈现风味层次。</p>
+            <div class="meta"><span>采收期 27 天</span><span>耐储 8 天</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的九一蘑菇品种，试试「鲜食」「浓香」「脆爽」或「耐储」等关键词。</p>
+    </div>
+  </section>
+
+  <!-- 基地 -->
+  <section id="base">
+    <div class="wrap">
+      <div class="showcase">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=900&q=70" alt="九一蘑菇种植基地外景，整齐的菌房与山间林地相邻" loading="lazy">
+          <figcaption>九一蘑菇种植基地主菌房区，海拔 620 米向阳缓坡，全年恒湿控温。</figcaption>
+        </figure>
+        <div>
+          <span class="eyebrow">种植基地</span>
+          <h2>九一蘑菇种植基地：先把环境做对</h2>
+          <p style="color:var(--ink-soft)">九一蘑菇种植基地的选址不追求面积，而是先看水源、看温差、看通风。基地划分为母种室、菌棒制作区、养菌区、出菇区与预冷分级区五个功能区，各区间有独立走廊与气压控制，减少交叉扰动带来的风险。</p>
+          <ul class="check-list">
+            <li><b>水质稳定</b>：取自山泉过滤水，每日检测电导率与余氯，作为九一蘑菇喷淋用水。</li>
+            <li><b>温差可控</b>：昼夜温差维持在 8–10℃，帮助九一蘑菇菌盖形成自然的紧实纹理。</li>
+            <li><b>气流有序</b>：菌房采用低速循环风，避免直吹菌盖导致失水卷边，保护九一蘑菇的外观。</li>
+            <li><b>分区管理</b>：不同九一蘑菇品种分棚编号，采收工具与周转筐按棚专用、按日消毒。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:2.6rem">
+        <article class="card">
+          <h3>从菌棒到出菇的全过程记录</h3>
+          <p>九一蘑菇种植基地的每一根菌棒都带有批次编号。拌料、灭菌、接种、养菌、搔菌、出菇六个环节分别记录温度、湿度与操作人员。九一蘑菇的批次编号与最终包装标签一致，出现问题可以快速定位到具体菌房与具体日期。</p>
+        </article>
+        <article class="card">
+          <h3>预冷分级与冷链发运</h3>
+          <p>九一蘑菇采收后在一小时内进入预冷间，先将品温降到 4℃ 左右，再进行人工分级。分级标准按菌盖直径、菌柄长度与完整度执行，九一蘑菇以均匀度作为主要判定依据，达不到标准的批次不进入包装线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 培育技术 -->
+  <section id="tech" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">培育技术</span>
+        <h2>九一蘑菇的六步培育流程</h2>
+        <p>九一蘑菇培育技术的核心在于把不确定的环境变量逐项收拢。以下六个环节构成九一蘑菇从菌种到采收的完整路径，每步都设有量化标准与复核节点。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>菌种筛选</h3>
+          <p>对九一蘑菇母种做纯度检测与小样出菇试验，记录菌丝生长速度与菇形稳定性，测试不合格的菌株一律不进扩繁线。</p>
+        </div>
+        <div class="step">
+          <h3>配方拌料</h3>
+          <p>以木屑、麦麸、玉米芯为主要基质，碳氮比按九一蘑菇品种微调，含水量控制在 62% 左右，拌料后静置回润。</p>
+        </div>
+        <div class="step">
+          <h3>高温灭菌</h3>
+          <p>菌棒装袋后进入灭菌柜，分段升温并保持足够时长的恒温，确保料袋中心温度达标，为九一蘑菇菌丝提供洁净起点。</p>
+        </div>
+        <div class="step">
+          <h3>接种养菌</h3>
+          <p>无菌环境下完成接种，进入养菌区避光培养。期间每日记录菌房温度，观察九一蘑菇菌丝扩展的均匀程度。</p>
+        </div>
+        <div class="step">
+          <h3>搔菌催蕾</h3>
+          <p>菌丝满袋后搔菌处理，通过拉大温差与调整光照诱导原基形成，使九一蘑菇的菇蕾数量与分布更整齐。</p>
+        </div>
+        <div class="step">
+          <h3>出菇与采收</h3>
+          <p>出菇期保持稳定湿度与通风，按九一蘑菇品种的采收窗口逐朵手摘，随即进入预冷分级，保证鲜度。</p>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:2.2rem">
+        <article class="card">
+          <h3>为什么要记录而不是记忆</h3>
+          <p>九一蘑菇养殖周期长、变量多，仅靠经验容易在同一次失误上反复。我们把关键参数写进批次记录，让每一次九一蘑菇的生长过程都可回看，问题才能被提前发现。</p>
+        </article>
+        <article class="card">
+          <h3>为什么坚持手摘</h3>
+          <p>九一蘑菇的菌盖薄而脆，机械采收容易带来切口撕裂，影响外观与保鲜。人工逐朵采摘稍慢，却能把完整度维持在较高水平。</p>
+        </article>
+        <article class="card">
+          <h3>为什么不做过度催产</h3>
+          <p>缩短培养周期确实能提高九一蘑菇单产，但纤维会变粗、香气会变薄。九一蘑菇宁愿减少采收茬次，也要保住每一个品种原有的风味走向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">基地资讯</span>
+        <h2>九一蘑菇种植基地近期动态</h2>
+        <p>记录九一蘑菇在菌房、品种与发运环节的最新进展。点击心形可标记你关注的九一蘑菇资讯，收藏状态会在本页保留。</p>
+      </div>
+
+      <div class="news">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="九一蘑菇种植基地晨间菌房外景，山间薄雾笼罩" loading="lazy">
+          <div class="body">
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <h3>冬季菌房保温方案完成升级</h3>
+            <p>九一蘑菇种植基地对六号与七号菌房加装了分区回风结构，冬季夜间温度波动由 2.5℃ 收窄到 1℃ 以内，九一蘑菇原基形成的整齐度有所提高。</p>
+            <div class="like-row">
+              <button class="ico-btn like" data-likes="42" aria-pressed="false">♥ 赞 <span>42</span></button>
+              <button class="ico-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="九一蘑菇菌棒整齐存放在养菌区的木架上" loading="lazy">
+          <div class="body">
+            <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+            <h3>九一蘑菇·松间完成新一轮稳定性试验</h3>
+            <p>该品种在连续三批出菇中表现出稳定的坚果香气与较高的耐储性，九一蘑菇计划在明年春季扩大该品种的菌棒投放规模。</p>
+            <div class="like-row">
+              <button class="ico-btn like" data-likes="37" aria-pressed="false">♥ 赞 <span>37</span></button>
+              <button class="ico-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=800&q=70" alt="九一蘑菇冷链周转箱在预冷区完成分装" loading="lazy">
+          <div class="body">
+            <time datetime="2026-10-25">2026 年 10 月 25 日</time>
+            <h3>九一蘑菇冷链线路新增两个中转节点</h3>
+            <p>通过调整预冷与中转安排，九一蘑菇运往西南与华北方向的到货温度更稳定，九一蘑菇的运输损耗率进一步下降。</p>
+            <div class="like-row">
+              <button class="ico-btn like" data-likes="29" aria-pressed="false">♥ 赞 <span>29</span></button>
+              <button class="ico-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于九一蘑菇的常见问答</h2>
+        <p>整理九一蘑菇客户最常提出的问题，涉及九一蘑菇的保鲜、选购与九一蘑菇种植基地的参观安排。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>九一蘑菇到家后能放多久？</summary>
+          <p>九一蘑菇属于鲜品，建议在 2–6℃ 冷藏环境中存放，并在三到五天内食用完。九一蘑菇·冬藏褐等耐储型品种可适当延长到七天左右。若需长期保存，可将九一蘑菇晾至半干后冷藏，或分装冷冻。</p>
+        </details>
+        <details class="faq">
+          <summary>九一蘑菇的菌盖出现轻微水渍是否正常？</summary>
+          <p>九一蘑菇在运输中偶有受压出现轻微水渍，属于正常物理现象。若仅是局部颜色变深、无异味、无黏滑感，可切除受影响部分后正常烹饪。若出现明显异味或发黏，请勿食用并联系客服处理。</p>
+        </details>
+        <details class="faq">
+          <summary>如何挑选适合炖汤的九一蘑菇？</summary>
+          <p>炖汤建议选择九一蘑菇·山岚香与九一蘑菇·松间，这两类九一蘑菇香气更集中，久煮后风味稳定。挑选时观察菌褶是否洁净、菌柄是否紧实，九一蘑菇的干制产品则以香气清正、无碎屑为佳。</p>
+        </details>
+        <details class="faq">
+          <summary>可以到九一蘑菇种植基地参观吗？</summary>
+          <p>可以。九一蘑菇种植基地在每周三与周六上午安排参观场次，参观区域包括养菌区与出菇区。为保证菌房环境稳定，需提前预约并更换专用隔离服，单场人数控制在二十人以内。</p>
+        </details>
+        <details class="faq">
+          <summary>九一蘑菇是否提供批量供货与定制包装？</summary>
+          <p>九一蘑菇支持餐饮与生鲜渠道的批量供货，可根据规格做分级定制与包装定制。请通过页脚联系方式提交需求，九一蘑菇会在两个工作日内给出品种建议与批次安排。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系与体验</span>
+        <h2>与九一蘑菇种植基地建立联系</h2>
+        <p>无论是预约参观、咨询九一蘑菇品种，还是洽谈供货合作，都可以在这里留下信息。我们会在两个工作日内回复。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">称呼</label>
+            <input type="text" id="cName" name="name" placeholder="怎么称呼您" required>
+          </div>
+          <div class="field">
+            <label for="cPhone">联系方式</label>
+            <input type="tel" id="cPhone" name="phone" placeholder="手机号或邮箱" required>
+          </div>
+          <div class="field">
+            <label for="cType">咨询类型</label>
+            <select id="cType" name="type">
+              <option value="visit">预约参观九一蘑菇种植基地</option>
+              <option value="variety">咨询九一蘑菇品种</option>
+              <option value="supply">洽谈九一蘑菇批量供货</option>
+              <option value="other">其他问题</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cMsg">留言内容</label>
+            <textarea id="cMsg" name="message" placeholder="请简单描述您的需求，例如希望了解哪一类九一蘑菇，或计划参观的时间"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="border:0">提交咨询</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+
+        <ul class="info-list">
+          <li>
+            <b>九一蘑菇种植基地</b>
+            <span>山岚镇向阳坡路 9 号 · 基地参观需提前预约</span>
+          </li>
+          <li>
+            <b>服务热线</b>
+            <span>400-910-9100（每日 08:00–20:00）</span>
+          </li>
+          <li>
+            <b>合作邮箱</b>
+            <span>service@91mogu.example</span>
+          </li>
+          <li>
+            <b>参观场次</b>
+            <span>每周三、周六上午 09:30 与 10:40 各一场</span>
+          </li>
+          <li>
+            <b>发货时效</b>
+            <span>九一蘑菇当日采摘当日发出，冷链全程温控</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>九一蘑菇</h3>
+        <p style="margin:.2rem 0 0;font-size:.92rem">九一蘑菇专注菌种、菌棒与仿野生环境控制，以九一蘑菇种植基地为依托，提供可追溯的九一蘑菇品种与稳定供货。</p>
+        <button class="ico-btn" id="copyLink" style="margin-top:1rem">🔗 复制本页链接</button>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#varieties">九一蘑菇品种</a></li>
+          <li><a href="#base">种植基地</a></li>
+          <li><a href="#tech">培育技术</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与体验</a></li>
+          <li><a href="#news">基地资讯</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>400-910-9100</li>
+          <li>service@91mogu.example</li>
+          <li>山岚镇向阳坡路 9 号</li>
+          <li>每日 08:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一蘑菇 版权所有</span>
+      <span>九一蘑菇 · 九一蘑菇种植基地 · 九一蘑菇品种与培育技术</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <h3 id="reportTitle">分享九一蘑菇页面</h3>
+    <p style="color:var(--ink-soft);font-size:.93rem">您可以复制本页链接，或直接把九一蘑菇种植基地的参观信息分享给需要的朋友。</p>
+    <div class="modal-actions">
+      <button class="ico-btn" id="reportClose">关闭</button>
+      <button class="copy-link" id="reportCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx=sections.indexOf(en.target);
+          if(idx>-1){
+            navLinks.forEach(function(a){a.classList.remove('active');});
+            navLinks[idx].classList.add('active');
+          }
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){if(s)io.observe(s);});
+  }
+
+  /* 品种标签筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var grid=document.getElementById('varietyGrid');
+  var items=Array.prototype.slice.call(grid.querySelectorAll('.variety'));
+  var searchInput=document.getElementById('varietySearch');
+  var searchClear=document.getElementById('searchClear');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(el){
+      var catOk=(currentFilter==='all'||el.dataset.cat===currentFilter);
+      var kwOk=(!kw||el.dataset.name.toLowerCase().indexOf(kw)>-1);
+      var show=catOk&&kwOk;
+      el.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchClear.addEventListener('click',function(){
+    searchInput.value='';
+    currentFilter='all';
+    chips.forEach(function(x){x.classList.toggle('on',x.dataset.filter==='all');});
+    applyFilter();
+  });
+
+  /* 点赞 + 收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var base=parseInt(likeBtn.dataset.likes,10);
+      var span=likeBtn.querySelector('span');
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.setAttribute('aria-pressed','false');
+        span.textContent=base;
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.setAttribute('aria-pressed','true');
+        span.textContent=base+1;
+      }
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      var on=saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed',on?'true':'false');
+      saveBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏这条九一蘑菇资讯':'已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}
+      catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',copyLink);
+
+  /* 弹窗 */
+  var modal=document.getElementById('reportModal');
+  function openModal(){modal.classList.add('show');}
+  function closeModal(){modal.classList.remove('show');}
+  document.getElementById('reportCopy').addEventListener('click',function(){copyLink();closeModal();});
+  document.getElementById('reportClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  var footerLink=document.getElementById('copyLink');
+  footerLink.addEventListener('contextmenu',function(e){e.preventDefault();openModal();});
+
+  /* 联系表单反馈 */
+  var form=document.getElementById('contactForm');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cName').value.trim();
+    var phone=document.getElementById('cPhone').value.trim();
+    if(!name||!phone){
+      formMsg.style.display='block';
+      formMsg.style.background='#fdeaea';
+      formMsg.style.color='#b03131';
+      formMsg.textContent='请先填写称呼与联系方式，方便九一蘑菇团队回复您。';
+      return;
+    }
+    formMsg.style.display='block';
+    formMsg.style.background='#e7f5ee';
+    formMsg.style.color='#144a36';
+    formMsg.textContent='提交成功，九一蘑菇团队会在两个工作日内与您联系。';
+    form.reset();
+    showToast('咨询已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
